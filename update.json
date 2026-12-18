@@ -1,0 +1,15 @@
+{
+  "version": "1.2.8",
+  "build": 12,
+  "notes": "旧地址迁移到 GitHub 清单",
+  "url": "https://aka.doubaocdn.com/s/UVskyRsNmZ",
+  "force": false,
+  "apps": [
+    {
+      "name": "言桥翻译",
+      "desc": "翻译工具",
+      "url": "https://pan.panlovoai.de5.net/trans/bot.php",
+      "icon": "https://aka.doubaocdn.com/s/rhsLFcZk5g"
+    }
+  ]
+}
