@@ -1,8 +1,8 @@
 {
-  "version": "1.2.8",
-  "build": 12,
-  "notes": "旧地址迁移到 GitHub 清单",
-  "url": "https://aka.doubaocdn.com/s/UVskyRsNmZ",
+  "version": "1.2.9",
+  "build": 13,
+  "notes": "更新清单和推荐应用改走 GitHub + jsDelivr，旧服务器暂停也不影响检测更新和推荐应用；清单多地址自动兜底；含 1.2.8 全部修复（清除全部缓存、上传记录卡片间距、原生选照片/动态/视频修复、视频预览本地缓存播放、黑夜模式等）。",
+  "url": "https://aka.doubaocdn.com/s/yTE3HuVHYp",
   "force": false,
   "apps": [
     {
