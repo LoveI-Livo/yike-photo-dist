@@ -1,8 +1,8 @@
 {
-  "version": "1.3.2",
-  "build": 16,
-  "notes": "1. 实况动态照片现在有封面预览图了：上传时自动解包 .livp 生成封面缩略图；已经上传过的实况照片点开看一次就会生成封面并自动显示，照片时间线和相册网格都能看到。\n2. 封面按文件 ID、MD5、原文件名多重索引，重命名后也能正常显示。\n3. 实况封面生成后网格自动刷新，不用重启 App。",
-  "url": "https://aka.doubaocdn.com/s/PJcgGOj6hK",
+  "version": "1.3.3",
+  "build": 17,
+  "notes": "1. 实况照片封面不再放应用数据目录，改存系统缓存目录 Library/Caches/live_thumbs，计入缓存大小，点清除缓存会一起清掉，不占应用数据空间。\n2. 封面只存一份 480px JPEG（约 20–50KB/张），按 MD5 单一索引；重命名不影响，删除照片同步删掉本地封面。\n3. 升级后自动清理旧版本残留的多份副本和旧目录。\n4. 清除缓存覆盖：实况封面、内存图片缓存、图片磁盘缓存、视频/实况解包缓存、临时文件、Library/Caches、WebView 缓存、URLCache。",
+  "url": "https://aka.doubaocdn.com/s/tH7UzdGeVA",
   "force": false,
   "apps": [
     {
